@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<rect width="1200" height="690" rx="24" fill="#f7f7f7"/>
+<rect x="38" y="26" width="1124" height="638" rx="18" fill="white" stroke="#d8d8d8"/>
+<path d="M248 88h913v557q0 18-18 18H248z" fill="#efefef"/>
+<path d="M248 27v635M39 88h1122" fill="none" stroke="#e5e5e5"/>
+<g fill="#e9e9e9"><rect x="63" y="49" width="106" height="20" rx="6"/><rect x="203" y="49" width="20" height="20" rx="5"/><rect x="274" y="53" width="114" height="12" rx="3"/>
+<rect x="63" y="108" width="17" height="17" rx="5"/><rect x="93" y="111" width="78" height="11" rx="3"/>
+<rect x="63" y="151" width="17" height="17" rx="5"/><rect x="93" y="154" width="110" height="11" rx="3"/>
+<rect x="63" y="194" width="17" height="17" rx="5"/><rect x="93" y="197" width="92" height="11" rx="3"/>
+<rect x="63" y="237" width="17" height="17" rx="5"/><rect x="93" y="240" width="124" height="11" rx="3"/>
+<rect x="63" y="280" width="17" height="17" rx="5"/><rect x="93" y="283" width="86" height="11" rx="3"/>
+<rect x="63" y="323" width="17" height="17" rx="5"/><rect x="93" y="326" width="108" height="11" rx="3"/>
+<rect x="63" y="520" width="17" height="17" rx="5"/><rect x="93" y="523" width="90" height="11" rx="3"/>
+<rect x="63" y="563" width="17" height="17" rx="5"/><rect x="93" y="566" width="101" height="11" rx="3"/>
+<circle cx="75" cy="626" r="14"/><rect x="101" y="615" width="73" height="8" rx="3"/><rect x="101" y="629" width="48" height="7" rx="3"/></g>
+<rect x="270" y="111" width="868" height="528" rx="10" fill="white"/>
+<path d="M288 152v-23h28m777 0h27v23m0 446v23h-27m-777 0h-28v-23" fill="none" stroke="#c5c5c5" stroke-width="1.6"/>
+<text x="704" y="383" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#858585">Buyora.ai</text>
+<path d="M1161 356h-24q-8 0-8 8v20q0 8 8 8h24z" fill="#927bfa"/><path d="m1145 364 2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" fill="white"/>
+</svg>

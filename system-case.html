@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><link rel="icon" href="./favicon.ico?v=80c5530759db" type="image/x-icon"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Продуктовый кейс под NDA о приложении для формирования привычек."><title>NDA — продуктовый кейс</title><link rel="stylesheet" href="case-nda.css">
+  <link rel="stylesheet" href="system-motion.css">
+  <link rel="stylesheet" href="case-lightbox.css">
+  <script src="system-motion.js" defer></script>
+</head>
+<body class="case-editorial" data-case-id="system">
+  <header class="ce-topbar"><div class="ce-topbar-left"><button class="ce-language" type="button" aria-label="Switch to English"><span class="ce-lang-ru">RU</span><span aria-hidden="true">/</span><span class="ce-lang-en">EN</span></button><a class="ce-back-link" href="./"><svg class="ce-back-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6 5 11l5 5M5 11h7c4 0 7 3 7 7"/></svg><span data-case-ru="ГЛАВНАЯ" data-case-en="HOME">ГЛАВНАЯ</span></a></div><a class="ce-contact-link" href="https://t.me/design_corp" target="_blank" rel="noreferrer"><svg class="ce-telegram-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 3.3 18.2 19c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L5.8 12.8 1 11.3c-1-.3-1.1-1 .2-1.5L20 2.6c.9-.3 1.7.2 1.4.7Z"/></svg><span data-case-ru="НАПИСАТЬ МНЕ" data-case-en="CONTACT ME">НАПИСАТЬ МНЕ</span></a></header>
+  <div class="system-motion-case ce-system-cover">
+    <div class="system-motion-media"><img data-system-motion src="assets/home-system-cover-v2.png" width="6708" height="4412" alt="Три экрана приложения: знакомство, дневной трекер и фокус месяца"></div>
+  </div>
+  <main class="ce-page">
+    <aside class="ce-toc" aria-label="Содержание кейса">
+      <strong data-case-ru="Содержание" data-case-en="Contents">Содержание</strong>
+      <a href="#overview" class="is-active" data-case-ru="Обзор" data-case-en="Overview">Обзор</a>
+      <a href="#product" data-case-ru="О продукте" data-case-en="About the product">О продукте</a>
+      <a href="#problem" data-case-ru="Задача" data-case-en="Objective">Задача</a>
+      <a href="#research" data-case-ru="Исследование" data-case-en="Research">Исследование</a>
+      <a href="#problem-statement" data-case-ru="Проблема" data-case-en="Problem">Проблема</a>
+      <a href="#hypothesis" data-case-ru="Гипотеза" data-case-en="Hypothesis">Гипотеза</a>
+      <a href="#model" data-case-ru="Решение" data-case-en="Solution">Решение</a>
+      <a href="#solutions" data-case-ru="Интерфейс" data-case-en="Interface">Интерфейс</a>
+      <a href="#prototype" data-case-ru="Проверка прототипа" data-case-en="Prototype checks">Проверка прототипа</a>
+      <a href="#results" data-case-ru="После запуска" data-case-en="After launch">После запуска</a>
+    </aside>
+    <article class="ce-story">
+      <header class="ce-intro" id="overview" data-case-section>
+        <span class="ce-kicker">Founding Product Designer</span>
+        <h1 class="ce-title" data-case-ru="Приложение для формирования привычек" data-case-en="Habit-building app">Приложение для формирования привычек</h1>
+        <div class="ce-role-contribution ce-system-overview">
+          <div>
+            <h2 class="ce-meta-heading" data-case-ru="Вклад" data-case-en="Contribution">Вклад</h2>
+            <p class="ce-system-lead" data-case-ru="Отвечал за продукт и дизайн первой версии трекера. На основе исследований определил, какие части авторской методики войдут в MVP и как связать ежедневные привычки, итоги недели и возврат к плану после перерыва." data-case-en="I led product and design for the first version of the habit tracker. Based on user research, I decided which parts of the course creator's method to include in the MVP and how daily habits, weekly reviews and returning after a break would fit together.">Отвечал за продукт и дизайн первой версии трекера. На основе исследований определил, какие части авторской методики войдут в MVP и как связать ежедневные привычки, итоги недели и возврат к плану после перерыва.</p>
+            <p class="ce-system-lead" data-case-ru="С помощью AI собрал рабочий прототип и провел UX-тесты с участницами курса. Затем передал бэкендеру готовый фронт и макеты с разметкой для интеграции." data-case-en="I built a working prototype with AI and ran usability tests with course participants. I then handed the backend developer the finished frontend and annotated designs for integration.">С помощью AI собрал рабочий прототип и провел UX-тесты с участницами курса. Затем передал бэкендеру готовый фронт и макеты с разметкой для интеграции.</p>
+          </div>
+          <div>
+            <h2 class="ce-meta-heading" data-case-ru="Метрики MVP" data-case-en="MVP metrics">Метрики MVP</h2>
+            <ul class="ce-system-results">
+              <li><button type="button" data-open-results aria-haspopup="dialog"><span data-case-ru="Завершение настройки" data-case-en="Setup completion">Завершение настройки</span><span class="ce-result-cloud" aria-hidden="true"></span></button></li>
+              <li><button type="button" data-open-results aria-haspopup="dialog"><span data-case-ru="Первая отметка" data-case-en="First logged action">Первая отметка</span><span class="ce-result-cloud" aria-hidden="true"></span></button></li>
+              <li><button type="button" data-open-results aria-haspopup="dialog"><span data-case-ru="Возврат к планерке" data-case-en="Return for a review">Возврат к планерке</span><span class="ce-result-cloud" aria-hidden="true"></span></button></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <section class="ce-section" id="product" data-case-section>
+        <h2 data-case-ru="О продукте" data-case-en="About the product">О продукте</h2>
+        <p><span data-case-ru="Мобильное приложение по подписке для тех, кто планирует по методике" data-case-en="A subscription-based mobile app for people who use the planning method developed by">Мобильное приложение по подписке для тех, кто планирует по методике</span> <a href="https://t.me/tvoylizochek" data-case-ru="Елизаветы Рыбаковой" data-case-en="Elizaveta Rybakova">Елизаветы Рыбаковой</a><span data-case-ru=". В начале месяца человек выбирает, на чем сосредоточиться, и составляет план из привычек и разовых задач." data-case-en=". At the start of the month, users choose a focus and plan their habits and one-off tasks.">. В начале месяца человек выбирает, на чем сосредоточиться, и составляет план из привычек и разовых задач.</span></p>
+        <p data-case-ru="Каждый день он отмечает выполненное в трекере. Из этих отметок складываются итоги недели и месяца: видно, что удалось сделать, какие задачи стоит перенести и где можно снизить нагрузку." data-case-en="Users mark completed activities in the tracker each day. These entries form their weekly and monthly reviews, showing what they accomplished, which tasks to reschedule and where to ease their workload.">Каждый день он отмечает выполненное в трекере. Из этих отметок складываются итоги недели и месяца: видно, что удалось сделать, какие задачи стоит перенести и где можно снизить нагрузку.</p>
+      </section>
+
+      <section class="ce-section" id="problem" data-case-section>
+        <h2 data-case-ru="Задача" data-case-en="Objective">Задача</h2>
+        <p data-case-ru="Первую версию приложения мы решили сделать для участниц курса. Они уже планировали по методике курса в Google Таблицах. Наша задача — сделать этот процесс удобным с телефона: чтобы одной отметки в трекере было достаточно и для учета привычки сегодня, и для подведения итогов недели." data-case-en="We designed the first version for course participants who already used the course’s planning method in Google Sheets. Our objective was to make planning convenient on a phone: a single check-in would both record a habit for the day and count toward the weekly review.">Первую версию приложения мы решили сделать для участниц курса. Они уже планировали по методике курса в Google Таблицах. Наша задача — сделать этот процесс удобным с телефона: чтобы одной отметки в трекере было достаточно и для учета привычки сегодня, и для подведения итогов недели.</p>
+        <p data-case-ru="Отдельно мы запланировали тесты с людьми, которые не проходили курс. Хотели понять, смогут ли они без объяснений автора составить первый план и разобраться, что сделать сегодня." data-case-en="We also planned tests with people who had never taken the course. We wanted to see whether they could create their first plan and work out what to do today without guidance from the author.">Отдельно мы запланировали тесты с людьми, которые не проходили курс. Хотели понять, смогут ли они без объяснений автора составить первый план и разобраться, что сделать сегодня.</p>
+        <figure class="ce-research-figure">
+          <img src="assets/system-research/course-tables.webp" width="1800" height="1338" loading="lazy" decoding="async" alt="Шаблоны плана и годового трекера в Google Таблицах, поверх них — шесть обезличенных отзывов о работе с таблицами" data-case-en-alt="The planning and annual tracker templates in Google Sheets, overlaid with six anonymized comments about using the spreadsheets">
+        </figure>
+      </section>
+
+      <section class="ce-section" id="research" data-case-section>
+        <h2 data-case-ru="Исследование" data-case-en="Research">Исследование</h2>
+        <p data-case-ru="Чтобы понять, какие части методики перенести в приложение в первую очередь, я изучил 72 ответа из двух опросов и провел четыре глубинных интервью с участницами курса." data-case-en="To decide which parts of the method belonged in the first release, I reviewed 72 responses from two surveys and conducted four in-depth interviews with course participants.">Чтобы понять, какие части методики перенести в приложение в первую очередь, я изучил 72 ответа из двух опросов и провел четыре глубинных интервью с участницами курса.</p>
+        <p><span data-case-ru="В анкете после первого блока" data-case-en="In the survey after the first course module,">В анкете после первого блока</span> <strong data-case-ru="20 из 29 участниц" data-case-en="20 of 29 respondents">20 из 29 участниц</strong> <span data-case-ru="упомянули хотя бы одну трудность: отставали от программы, не успевали выполнять задания или оставляли настройку плана незавершенной. На интервью мы разобрали, как участницы вели план на практике." data-case-en="reported at least one difficulty: falling behind, running out of time for assignments or leaving setup unfinished. In interviews we explored how participants used their plans in practice.">упомянули хотя бы одну трудность: отставали от программы, не успевали выполнять задания или оставляли настройку плана незавершенной. На интервью мы разобрали, как участницы вели план на практике.</span></p>
+        <ul>
+          <li><strong data-case-ru="Ежедневные отметки." data-case-en="Daily check-ins.">Ежедневные отметки.</strong> <span data-case-ru="Три из четырех участниц продолжали отмечать привычки в трекере, хотя другими частями методики пользовались по-разному." data-case-en="Three of the four kept tracking habits even though they used the rest of the method differently.">Три из четырех участниц продолжали отмечать привычки в трекере, хотя другими частями методики пользовались по-разному.</span></li>
+          <li><strong data-case-ru="Возврат после паузы." data-case-en="Returning after a break.">Возврат после паузы.</strong> <span data-case-ru="Одна участница воспринимала пропущенные дни как долг. В итоге она решила продолжить с текущего дня." data-case-en="One participant saw missed days as a backlog. She eventually decided to resume from the current day.">Одна участница воспринимала пропущенные дни как долг. В итоге она решила продолжить с текущего дня.</span></li>
+        </ul>
+        <p><strong data-case-ru="Каждую привычку приходилось вести дважды — сначала отмечать в трекере, затем переносить отметки в недельный отчет." data-case-en="Each habit had to be recorded twice: first in the tracker, then in the weekly report.">Каждую привычку приходилось вести дважды — сначала отмечать в трекере, затем переносить отметки в недельный отчет.</strong> <span data-case-ru="Об этом рассказали две участницы. Даже небольшое изменение на ходу давалось с трудом: чтобы добавить йогу в план, одной из участниц пришлось открыть ноутбук. В итоге значительная часть усилий уходила на ведение системы." data-case-en="Two participants described this routine. Even a small change was hard to make on the go: one participant had to open her laptop to add yoga to her plan. Maintaining the system took considerable effort.">Об этом рассказали две участницы. Даже небольшое изменение на ходу давалось с трудом: чтобы добавить йогу в план, одной из участниц пришлось открыть ноутбук. В итоге значительная часть усилий уходила на ведение системы.</span></p>
+        <p data-case-ru="Поэтому в основу MVP я положил дневной трекер. Отметки из него автоматически попадают в итоги недели, а после перерыва можно продолжить с сегодняшнего дня, сохранив историю." data-case-en="I made daily tracking the core of the MVP. Check-ins feed directly into the weekly review, and users can resume today after a break while keeping their history.">Поэтому в основу MVP я положил дневной трекер. Отметки из него автоматически попадают в итоги недели, а после перерыва можно продолжить с сегодняшнего дня, сохранив историю.</p>
+        <figure class="ce-research-figure">
+          <img src="assets/system-research/research-synthesis.webp" width="1800" height="1338" loading="lazy" decoding="async" alt="Доска с четырьмя наблюдениями и решениями, рядом фрагмент гайда интервью" data-case-en-alt="Board with four interview observations and decisions, alongside an excerpt from the interview guide">
+        </figure>
+
+        <h3 class="ce-subhead" data-case-ru="Бенчмарк" data-case-en="Product benchmark">Бенчмарк</h3>
+        <p data-case-ru="Сравнил, как Structured, Tide, Baseline и Oura показывают план дня и подводят человека к первому действию." data-case-en="I compared how Structured, Tide, Baseline and Oura present the day and guide users toward their first action.">Сравнил, как Structured, Tide, Baseline и Oura показывают план дня и подводят человека к первому действию.</p>
+        <ul>
+          <li><strong data-case-ru="План на день." data-case-en="Daily plan.">План на день.</strong> <span data-case-ru="В Structured задачи расположены на временной шкале. В нашем трекере привычки сгруппированы по времени дня, чтобы было видно, что можно сделать сейчас." data-case-en="Structured places tasks on a timeline. Our tracker groups habits by time of day so users can see what they can do now.">В Structured задачи расположены на временной шкале. В нашем трекере привычки сгруппированы по времени дня, чтобы было видно, что можно сделать сейчас.</span></li>
+          <li><strong data-case-ru="Первое действие." data-case-en="First action.">Первое действие.</strong> <span data-case-ru="Tide начинает с выбора цели, а Baseline после вопроса о самочувствии предлагает короткую практику еще до регистрации. Для нашего прототипа я сформулировал вопрос: сможет ли участница после выбора фокуса найти первое действие на сегодня?" data-case-en="Tide starts with a goal, while Baseline offers a short practice before registration after asking how the user feels. In our prototype I wanted to check whether choosing a focus helped participants find their first action for today.">Tide начинает с выбора цели, а Baseline после вопроса о самочувствии предлагает короткую практику еще до регистрации. Для нашего прототипа я сформулировал вопрос: сможет ли участница после выбора фокуса найти первое действие на сегодня?</span></li>
+          <li><strong data-case-ru="Согласия." data-case-en="Consent.">Согласия.</strong> <span data-case-ru="В Oura принятие условий и подписка на рассылку разделены. Пользователь может отдельно решить, хочет ли получать письма." data-case-en="Oura separates accepting the terms from opting into emails, giving users a separate choice about communications.">В Oura принятие условий и подписка на рассылку разделены. Пользователь может отдельно решить, хочет ли получать письма.</span></li>
+        </ul>
+        <figure class="ce-research-figure">
+          <img src="assets/system-research/competitor-benchmark.webp" width="1800" height="1338" loading="lazy" decoding="async" alt="Карта экранов Structured, Oura, Tide и Baseline с разбором планирования дня и первого запуска" data-case-en-alt="Screens from Structured, Oura, Tide, and Baseline with an analysis of daily planning and onboarding">
+        </figure>
+      </section>
+
+      <section class="ce-section" id="problem-statement" data-case-section>
+        <h2 data-case-ru="Проблема" data-case-en="Problem">Проблема</h2>
+        <p><strong data-case-ru="Для SaaS-продукта риск возникал после первой настройки." data-case-en="For the SaaS product, the risk came after initial setup.">Для SaaS-продукта риск возникал после первой настройки.</strong> <span data-case-ru="Участница могла составить план на месяц и при этом так и не почувствовать, что приложение облегчает ей день. Если ей самой приходится сверяться с планом, собирать итоги и разбираться, что делать дальше, у нее мало причин возвращаться в трекер каждый день и продлевать подписку." data-case-en="A participant could plan her month without ever feeling that the app made her day easier. If she still had to consult the plan, compile her weekly review and figure out what to do next, she would have little reason to return every day or renew her subscription.">Участница могла составить план на месяц и при этом так и не почувствовать, что приложение облегчает ей день. Если ей самой приходится сверяться с планом, собирать итоги и разбираться, что делать дальше, у нее мало причин возвращаться в трекер каждый день и продлевать подписку.</span></p>
+      </section>
+
+      <section class="ce-section" id="hypothesis" data-case-section>
+        <h2 data-case-ru="Продуктовая гипотеза" data-case-en="Product hypothesis">Продуктовая гипотеза</h2>
+        <p data-case-ru="Если дать пользователю выбрать фокус и перейти к первому действию без настройки нескольких таблиц, больше людей сделают первую отметку. Если недельная планерка уже содержит эти отметки, у пользователя будет меньше работы перед подведением итогов и больше причин вернуться к плану." data-case-en="If users can choose a focus and get to their first action without setting up several spreadsheets, more of them will log a first action. If the weekly review already includes those entries, users will have less preparation to do and more reason to return to the plan.">Если дать пользователю выбрать фокус и перейти к первому действию без настройки нескольких таблиц, больше людей сделают первую отметку. Если недельная планерка уже содержит эти отметки, у пользователя будет меньше работы перед подведением итогов и больше причин вернуться к плану.</p>
+      </section>
+
+      <section class="ce-section" id="model" data-case-section>
+        <h2 data-case-ru="Решение" data-case-en="Solution">Решение</h2>
+        <p data-case-ru="Я предложил вынести на главный экран действия на сегодня, а недельные и месячные итоги собирать из тех же отметок. В сценарии возврата можно начать с текущего дня и уменьшить нагрузку. Прошлые отметки сохраняются. Так фокусы месяца, дневной трекер и планерки работают на одних данных." data-case-en="I proposed putting today’s actions on the home screen and building weekly and monthly reviews from the same entries. After a break, users can resume today and reduce their workload while keeping past entries. Monthly focuses, the daily tracker, and reviews use the same data.">Я предложил вынести на главный экран действия на сегодня, а недельные и месячные итоги собирать из тех же отметок. В сценарии возврата можно начать с текущего дня и уменьшить нагрузку. Прошлые отметки сохраняются. Так фокусы месяца, дневной трекер и планерки работают на одних данных.</p>
+        <p data-case-ru="С автором методики и командой обсудили, что считать выполнением, когда изменение расписания должно вступать в силу и что делать с незавершёнными действиями при закрытии недели." data-case-en="With the creator of the method and her team, I discussed what counts as completion, when schedule changes should take effect, and what happens to unfinished actions at the end of a week.">С автором методики и командой обсудили, что считать выполнением, когда изменение расписания должно вступать в силу и что делать с незавершёнными действиями при закрытии недели.</p>
+      <h3 data-case-ru="Что вошло в первую версию и почему" data-case-en="What made the first version and why">Что вошло в первую версию и почему</h3><div style="overflow-x:auto"><table class="ce-table"><thead><tr><th data-case-ru="Что вошло" data-case-en="MVP scope">Что вошло</th><th data-case-ru="Почему" data-case-en="Evidence">Почему</th><th data-case-ru="Как проверить" data-case-en="Evaluation">Как проверить</th></tr></thead><tbody><tr><td data-case-ru="Дневная отметка" data-case-en="Daily check-in">Дневная отметка</td><td data-case-ru="Три участницы продолжали вести трекер в таблице." data-case-en="Three participants still used a spreadsheet tracker.">Три участницы продолжали вести трекер в таблице.</td><td data-case-ru="Получится ли самостоятельно отметить первое действие?" data-case-en="Can someone record their first action independently?">Получится ли самостоятельно отметить первое действие?</td></tr><tr><td data-case-ru="Возврат после паузы" data-case-en="Return after a break">Возврат после паузы</td><td data-case-ru="Участнице казалось, что сначала надо наверстать пропущенные дни." data-case-en="A participant thought she had to catch up on missed days first.">Участнице казалось, что сначала надо наверстать пропущенные дни.</td><td data-case-ru="Можно ли продолжить с сегодняшнего дня и сохранить прошлые отметки?" data-case-en="Can someone resume today while keeping earlier entries?">Можно ли продолжить с сегодняшнего дня и сохранить прошлые отметки?</td></tr><tr><td data-case-ru="Обзор недели" data-case-en="Weekly review">Обзор недели</td><td data-case-ru="Итоги собирали вручную из разных таблиц." data-case-en="Weekly summaries required copying entries across spreadsheets.">Итоги собирали вручную из разных таблиц.</td><td data-case-ru="Помогают ли отметки решить, что оставить в плане на следующую неделю?" data-case-en="Do check-ins help people decide what to keep next week?">Помогают ли отметки решить, что оставить в плане на следующую неделю?</td></tr></tbody></table></div></section>
+
+      <section class="ce-section" id="solutions" data-case-section>
+        <h2 data-case-ru="От первой настройки до смены планов" data-case-en="From initial setup to changing plans">От первой настройки до смены планов</h2>
+        <div class="ce-system-views">
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/intro.png" width="1572" height="3408" loading="lazy" alt="Знакомство с методикой" data-case-en-alt="Introduction to the method"></div></div>
+            <figcaption><strong data-case-en="Introduction to the method">Знакомство с методикой</strong></figcaption>
+          </figure>
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/life-areas.png" width="1572" height="3408" loading="lazy" alt="Выбор сфер жизни" data-case-en-alt="Choosing life areas"></div></div>
+            <figcaption><strong data-case-en="Choosing life areas">Выбор сфер жизни</strong></figcaption>
+          </figure>
+        </div>
+        <p data-case-ru="При выборе сфер жизни можно послушать пояснение автора методики или прочитать расшифровку. Когда человек собирает план на месяц, он выбирает привычки и задаёт, как часто хочет их повторять." data-case-en="During setup, users can listen to the author’s guidance on life areas or read the transcript. When planning the month, they choose habits and how often to repeat them.">При выборе сфер жизни можно послушать пояснение автора методики или прочитать расшифровку. Когда человек собирает план на месяц, он выбирает привычки и задаёт, как часто хочет их повторять.</p>
+        <div class="ce-system-views">
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/areas-guidance.png" width="1572" height="3408" loading="lazy" alt="Подсказка автора при выборе сфер" data-case-en-alt="Guidance on choosing life areas"></div></div>
+            <figcaption><strong data-case-en="Guidance on choosing life areas">Подсказка автора при выборе сфер</strong></figcaption>
+          </figure>
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/monthly-habits.png" width="1572" height="3408" loading="lazy" alt="Выбор привычек на май" data-case-en-alt="Choosing habits for May"></div></div>
+            <figcaption><strong data-case-en="Choosing habits for May">Выбор привычек на май</strong></figcaption>
+          </figure>
+        </div>
+        <p data-case-ru="Перед переходом к неделе приложение собирает привычки, разовые действия и события на одном экране. Здесь можно проверить, сколько всего запланировано на месяц." data-case-en="Before moving on to the week, users can review their habits, one-off tasks and events together to see how much they have planned for the month.">Перед переходом к неделе приложение собирает привычки, разовые действия и события на одном экране. Здесь можно проверить, сколько всего запланировано на месяц.</p>
+        <div class="ce-system-views">
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/monthly-plan.png" width="1572" height="3408" loading="lazy" alt="Проверка плана на месяц" data-case-en-alt="Reviewing the monthly plan"></div></div>
+            <figcaption><strong data-case-en="Reviewing the monthly plan">Проверка плана на месяц</strong></figcaption>
+          </figure>
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/plan-ready.png" width="1572" height="3408" loading="lazy" alt="Переход от плана месяца к неделе" data-case-en-alt="Moving from the monthly plan to the week"></div></div>
+            <figcaption><strong data-case-en="Moving from the monthly plan to the week">Переход от плана месяца к неделе</strong></figcaption>
+          </figure>
+        </div>
+        <h3 data-case-en="Monthly review">Итоги месяца</h3>
+        <div class="ce-system-views">
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/previous-month.png" width="1572" height="3408" loading="lazy" alt="Отметки трекера за прошлый месяц" data-case-en-alt="Tracker entries from the previous month"></div></div>
+            <figcaption><strong data-case-en="Tracker entries from the previous month">Отметки трекера за прошлый месяц</strong></figcaption>
+          </figure>
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/focus-review.png" width="393" height="852" loading="lazy" alt="Раскрытый список завершённых фокусов в итогах месяца" data-case-en-alt="Expanded list of completed focuses in the monthly review"></div></div>
+            <figcaption><strong data-case-en="Completed focuses">Завершённые фокусы месяца</strong></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="ce-section" id="prototype" data-case-section>
+        <h2 data-case-ru="Что проверил и что изменил" data-case-en="What I checked and changed">Что проверил и что изменил</h2>
+        <p data-case-ru="Начал с аудита 133 экранов и состояний исходного прототипа. После разбора уточнил кнопки продолжения, разделил действия с разными последствиями и добавил сценарий возврата после паузы. Например, перенос ближайшей планерки и всей серии теперь обозначены как разные варианты." data-case-en="I started by auditing 133 screens and states in the original prototype. After the review, I made the next-step buttons more specific, separated actions with different consequences, and added a flow for returning after a break. For example, moving the next review and moving the entire series are distinct choices.">Начал с аудита 133 экранов и состояний исходного прототипа. После разбора уточнил кнопки продолжения, разделил действия с разными последствиями и добавил сценарий возврата после паузы. Например, перенос ближайшей планерки и всей серии теперь обозначены как разные варианты.</p>
+        <div class="ce-system-views">
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/reschedule.webp" width="786" height="1704" loading="lazy" alt="Выбор новой даты для ближайшей или всех будущих планерок" data-case-en-alt="Choosing a new date for one review or all future reviews"></div></div>
+            <figcaption><strong data-case-en="Rescheduling a review">Перенос планерки</strong><span data-case-en="Change the date of one review or the whole series.">Можно изменить дату одной планерки или всей серии.</span></figcaption>
+          </figure>
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/task-months.png" width="1572" height="3408" loading="lazy" alt="Выбор месяцев для переноса задачи" data-case-en-alt="Choosing months for a carried-over task"></div></div>
+            <figcaption><strong data-case-en="Choosing months for a carried-over task">Выбор месяцев для переноса задачи</strong></figcaption>
+          </figure>
+        </div>
+        <h3 data-case-ru="От цели месяца к первому действию" data-case-en="From a monthly goal to the first action">От цели месяца к первому действию</h3>
+        <p data-case-ru="Задача состояла в том, чтобы выбрать цель на месяц и найти в дневном трекере первое действие для неё. Меня интересовал переход между экранами. Понятно ли человеку, что из его плана можно сделать уже сегодня?" data-case-en="The task was to choose a monthly goal and find the first action for it in the daily tracker. I wanted to see whether someone moving between those screens could tell what to do today.">Задача состояла в том, чтобы выбрать цель на месяц и найти в дневном трекере первое действие для неё. Меня интересовал переход между экранами. Понятно ли человеку, что из его плана можно сделать уже сегодня?</p>
+        <div class="ce-system-views">
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/focus.webp" width="786" height="1704" loading="lazy" alt="Два фокуса месяца с прогрессом и календарём" data-case-en-alt="Two monthly focuses with progress and a calendar"></div></div>
+            <figcaption><strong data-case-en="Monthly focuses">Фокусы месяца</strong><span data-case-en="Each focus has tasks and a progress indicator.">У каждого фокуса есть задачи и прогресс.</span></figcaption>
+          </figure>
+          <figure>
+            <div class="ce-device-card"><div class="ce-iphone"><img src="assets/system-prototype/tracker.webp" width="786" height="1704" loading="lazy" alt="Трекер с выбором периода и списком привычек на день" data-case-en-alt="Tracker with a period selector and daily habits"></div></div>
+            <figcaption><strong data-case-en="Daily tracker">Дневной трекер</strong><span data-case-en="Habits are grouped by time of day.">Привычки сгруппированы по времени дня.</span></figcaption>
+          </figure>
+        </div>
+        <h3 data-case-ru="Возврат после пропущенной недели" data-case-en="Returning after a missed week">Возврат после пропущенной недели</h3>
+        <p data-case-ru="Во втором сценарии неделя прошла без отметок, и нужно было вернуться к плану. Я проверял, понятно ли, с какого дня продолжить. В прототипе можно начать с сегодняшнего дня, сохранить прошлые отметки и уменьшить нагрузку на следующую неделю." data-case-en="In the second scenario, a week had passed without any entries and the task was to resume the plan. I checked whether it was clear which day to start from. The prototype lets users resume today, keep earlier entries and reduce the workload for the next week.">Во втором сценарии неделя прошла без отметок, и нужно было вернуться к плану. Я проверял, понятно ли, с какого дня продолжить. В прототипе можно начать с сегодняшнего дня, сохранить прошлые отметки и уменьшить нагрузку на следующую неделю.</p>
+      </section>
+
+      <section class="ce-section" id="results" data-case-section>
+        <h2 data-case-ru="Какие шаги я бы измерял после запуска" data-case-en="What I would measure after launch">Какие шаги я бы измерял после запуска</h2>
+        <ul>
+          <li data-case-ru="Завершение настройки — доля начавших настройку, которые выбрали первый фокус и добавили к нему действие." data-case-en="Setup completion: among users who start setup, the share who choose a first focus and add an action to it.">Завершение настройки — доля начавших настройку, которые выбрали первый фокус и добавили к нему действие.</li>
+          <li data-case-ru="Первая отметка — доля завершивших настройку, которые отметили хотя бы одно действие в трекере в течение суток после настройки." data-case-en="First logged action: among users who complete setup, the share who log an action in the tracker within 24 hours.">Первая отметка — доля завершивших настройку, которые отметили хотя бы одно действие в трекере в течение суток после настройки.</li>
+          <li data-case-ru="Возврат к планерке — доля пользователей с первой отметкой, которые завершили первую недельную планерку в течение семи дней после того, как она стала доступна." data-case-en="Return for a review: among users who log a first action, the share who finish their first weekly review within seven days of it becoming available.">Возврат к планерке — доля пользователей с первой отметкой, которые завершили первую недельную планерку в течение семи дней после того, как она стала доступна.</li>
+        </ul>
+        <p data-case-ru="Я бы посмотрел, на каком шаге теряется больше всего пользователей, и начал бы с разбора этого сценария." data-case-en="I would look for the step with the highest drop-off and investigate that part of the experience first.">Я бы посмотрел, на каком шаге теряется больше всего пользователей, и начал бы с разбора этого сценария.</p>
+      </section>
+    </article>
+  </main>
+  <dialog class="ce-system-dialog" id="system-results-dialog" aria-labelledby="system-results-title">
+    <form method="dialog" class="ce-system-dialog-close">
+      <button type="submit" aria-labelledby="system-results-close-label" autofocus>
+        <span aria-hidden="true">×</span>
+        <span id="system-results-close-label" hidden data-case-ru="Закрыть" data-case-en="Close">Закрыть</span>
+      </button>
+    </form>
+    <h2 id="system-results-title" data-case-ru="Приложение в разработке" data-case-en="The app is in development">Приложение в разработке</h2>
+    <p data-case-ru="За подробностями о проекте напишите мне в личные сообщения." data-case-en="Message me directly for more details about the project.">За подробностями о проекте напишите мне в личные сообщения.</p>
+    <a href="https://t.me/design_corp" target="_blank" rel="noreferrer" data-case-ru="Написать в Telegram" data-case-en="Message me on Telegram">Написать в Telegram</a>
+  </dialog>
+  <script src="case-nda-language.js"></script>
+  <script src="case-editorial.js"></script>
+  <script src="case-lightbox.js"></script>
+  <script src="typography.js"></script>
+  <script>
+    (() => {
+      const dialog = document.querySelector('#system-results-dialog');
+      document.querySelector('.ce-story').addEventListener('click', (event) => {
+        const trigger = event.target.closest('[data-open-results]');
+        if (!trigger) return;
+        trigger.classList.toggle('pointer-focus', event.detail > 0);
+        dialog.showModal();
+      });
+      document.addEventListener('keydown', () => {
+        document.querySelector('.ce-system-results .pointer-focus')?.classList.remove('pointer-focus');
+      });
+    })();
+  </script>
+</body></html>

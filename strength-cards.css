@@ -1,0 +1,55 @@
+/* Strength cards keep their original portrait crops until opened. */
+.h-photo-strip .h-photo {
+  transition: width .36s ease, height .36s ease, filter .3s ease, box-shadow .3s ease;
+}
+.h-photo-strip button.h-photo { cursor: pointer; text-align: left; }
+.h-photo-strip .h-photo img { display: block; }
+.h-photo-strip .h-photo[data-open] {
+  z-index: 8;
+  width: 252px;
+  height: 342px;
+  border-color: #b87760;
+  box-shadow: 0 12px 30px #27100d38;
+}
+.h-photo-strip:has([data-open]) .h-photo:not([data-open]) { filter: blur(4px) brightness(.66); }
+.h-photo .skill-copy {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 18px;
+  color: #fff;
+  background: linear-gradient(170deg, #822b271a 10%, #842c2444 36%, #39191aee 72%, #210f10 100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s ease, visibility .25s;
+}
+.h-photo[data-open] .skill-copy { opacity: 1; visibility: visible; }
+.h-photo[data-open] > span { opacity: 0; }
+.h-photo .skill-copy strong { font: 500 20px/1.15 var(--h-mono); text-transform: uppercase; }
+.h-photo .skill-copy small { font: 400 14px/1.42 var(--h-font); }
+.h-photo:focus-visible { outline: 2px solid #bd4d21; outline-offset: 3px; }
+@media (min-width:721px) and (max-width:900px) {
+  .h-photo-strip { transform: translateX(-50%) scale(.91); }
+}
+@media (max-width:720px) {
+  .h-photo-strip { min-height: 238px; }
+  .h-photo-strip .h-photo:nth-child(1), .h-photo-strip .h-photo:nth-child(5) { display: block; width: 13%; height: 76%; }
+  .h-photo-strip .h-photo:nth-child(2), .h-photo-strip .h-photo:nth-child(4) { width: 14%; }
+  .h-photo-strip .h-photo:nth-child(2) { left: 15%; }
+  .h-photo-strip .h-photo:nth-child(4) { right: 15%; }
+  .h-photo-strip .h-photo:nth-child(3) { width: 38%; }
+  .h-photo-strip button.h-photo[data-open] { width: 82%; height: 100%; top: 0; }
+  .h-photo .skill-copy { padding: 14px; }
+  .h-photo .skill-copy small { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .h-photo-strip .h-photo, .h-photo .skill-copy { transition: none; }
+}
+.h-photo-strip button.h-photo[data-open] {
+  margin-top: var(--open-offset, 0px);
+  height: var(--open-height, 342px);
+}
+.h-photo-strip[inert] { pointer-events: none; }

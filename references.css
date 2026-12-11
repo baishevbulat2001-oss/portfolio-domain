@@ -1,0 +1,32 @@
+.ref-pill { zoom: .92;
+  display:inline-flex; align-items:center; gap:9px; justify-self:end;
+  width:max-content; max-width:100%; min-height:42px; padding:5px 15px 5px 6px;
+  border:0; border-radius:999px; background:#f3f3f3; color:#222;
+  font:500 14px/1.2 var(--h-mono,monospace); cursor:pointer;
+}
+.ref-pill:hover { background:#e9e9e9 }
+.ref-pill:focus-visible,.ref-note :focus-visible { outline:2px solid currentColor; outline-offset:3px }
+.ref-photo { display:block; width:30px; height:30px; overflow:hidden; border-radius:50% }
+.ref-photo img { width:100%; height:100%; display:block }
+.ref-pill[aria-controls="ref-note-unix"] .ref-photo img { filter:blur(2px); transform:scale(1.18) }
+.ref-label { display:grid; gap:2px; text-align:left }
+.ref-role { color:#686868; font:400 12px/1.2 system-ui,sans-serif }
+.ref-note { position:fixed; inset:0; margin:auto; box-sizing:border-box; width:min(480px,calc(100vw - 32px)); padding:32px;
+  color:#222; background:white; border:0; border-radius:18px; font:16px/1.5 system-ui,sans-serif }
+.ref-note::backdrop { background:rgb(20 15 18 / 30%); backdrop-filter:blur(5px); -webkit-backdrop-filter:blur(5px) }
+.ref-note h2 { margin:0 24px 12px 0; font:500 27px/1.15 var(--h-serif,Georgia,serif) }
+.ref-note p { margin:0 0 22px; color:#555 }
+.ref-actions a { color:#a63b14; text-decoration:underline; text-underline-offset:3px }
+.ref-actions button { position:absolute; right:12px; top:12px; width:36px; height:36px; padding:0; border:0; border-radius:50%; background:white; color:#555; cursor:pointer; font-size:0 }
+.ref-actions button::after { content:"×"; font:24px/1 sans-serif }
+html:lang(en) .ref-ru,html:not(:lang(en)) .ref-en { display:none }
+.career-position .ref-pill { margin-top:10px }
+@media(min-width:701px) {
+  .h-career-list article:has(.ref-pill) { display:grid; grid-template-columns:1fr auto; column-gap:16px; align-items:center }
+  .h-career-list article:has(.ref-pill) time,.h-career-list article:has(.ref-pill) h3 { grid-column:1 }
+  .h-career-list .ref-pill { grid-column:2; grid-row:1 / 3 }
+}
+@media(max-width:700px) { .h-career-list .ref-pill { margin-top:12px } }
+.ref-contacts a { color:inherit; text-decoration:underline; text-underline-offset:3px }
+
+.ref-pill.ref-pill--pointer:focus { outline: none }
